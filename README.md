@@ -215,7 +215,4 @@ The dataset contains recipe-related information including and downloaded from Ka
 Electronics and Communication Engineering
 Machine Learning | Embedded Systems 
 
-# License
-
-This project is distributed under the MIT License.
 
